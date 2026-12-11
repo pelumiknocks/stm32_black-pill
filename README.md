@@ -3,7 +3,7 @@
 A 2-layer, 30 × 56 mm STM32F411CEU6 development board. I designed it from scratch in **KiCad 10**: schematic, layout and routing.
 It follows the layout of the popular WeAct "Black Pill": USB-C power and programming, a 25 MHz crystal, SWD debug header, reset/boot buttons, a user LED on PC13 and two rows of breadboard-friendly pin headers.
 
-I built it to learn PCB design starting with no electronics or KiCad background. The schematic, footprints, placement and routing were done by hand. I used an AI assistant as a tutor for explanations, design reviews and DRC debugging.
+I built it to learn more about PCB design in general. The schematic, footprints, placement and routing were done by hand. I used an AI assistant as a tutor for explanations, design reviews and DRC debugging.
 
 ![3D view of the board](images/3d_view.png)
 
